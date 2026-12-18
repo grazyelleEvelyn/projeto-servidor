@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha biblioteca</title>
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <main class="cartao">
+    <p class="etiqueta">IFPI · Biblioteca acadêmica · 2026/02</p>
+    <h1>Olá, {{NOME}}!</h1>
+    <p>{{CURSO}} · Módulo {{MODULO}} · Matrícula {{MATRICULA}}</p>
+
+    <section class="resumo">
+      <div class="indicador">Livros emprestados<strong>{{TOTAL}}</strong></div>
+      <div class="indicador">Curso<strong>{{CURSO}}</strong></div>
+      <div class="indicador">Módulo<strong>{{MODULO}}</strong></div>
+    </section>
+
+    <h2>Meus livros</h2>
+    <div class="tabela">
+      <table>
+        <thead>
+          <tr>
+            <th>Livro</th>
+            <th>Autor(a)</th>
+            <th>Data de publicação</th>
+            <th>Sinopse</th>
+            <th>Empréstimo</th>
+            <th>Devolução</th>
+          </tr>
+        </thead>
+        <tbody>{{LIVROS}}</tbody>
+      </table>
+    </div>
+
+    <a class="botao" href="/">Voltar ao login</a>
+  </main>
+</body>
+</html>

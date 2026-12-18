@@ -1,0 +1,140 @@
+
+/* Configuração geral */
+* {
+    box-sizing: border-box;
+}
+
+/* Estilização do corpo da página */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: #ffffff;
+    color: #21093b;
+    font-family: Arial, sans-serif;
+}
+
+/* Cartão principal */
+.cartao {
+    width: min(100%, 900px);
+    padding: 32px;
+    border: 1px solid #dfe6e7;
+    border-radius: 18px;
+    background: rgb(190, 162, 235);
+    box-shadow: 0 12px 32px #23173a12;
+}
+
+/* Cartão de login */
+.login {
+    max-width: 460px;
+}
+
+/* Etiquetas */
+.etiqueta {
+    color: #7b59d8;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+/* Campos e rótulos */
+label {
+    display: block;
+    margin: 18px 0 6px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b2aaba;
+    border-radius: 8px;
+    font: inherit;
+}
+
+/* Botões e links */
+button,
+.botao {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 8px;
+    background: #7b59d8;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Resumo e indicadores */
+.resumo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.indicador {
+    background: #edf6f4;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.indicador strong {
+    display: block;
+    font-size: 28px;
+    margin-top: 8px;
+}
+
+/* Tabelas */
+.tabela {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dfe6e7;
+}
+
+th {
+    background: #201c2c;
+    color: white;
+}
+
+/* Mensagens e situações */
+.ok {
+    color: #6138d4;
+    font-weight: bold;
+}
+
+.alerta {
+    color: #b42318;
+    font-weight: bold;
+}
+
+#mensagem {
+    color: #6531f5;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .cartao {
+        padding: 20px;
+    }
+
+    body {
+        padding: 12px;
+    }
+}

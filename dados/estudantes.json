@@ -1,0 +1,86 @@
+[
+    {
+        "matricula": "2026001",
+        "senha": "123456",
+        "nome": "Ane Pacheco",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "meus livros": [
+            {
+                "nome": "Para todos os garotos que eu já amei",
+                "autor(a)":"Jenny Han",
+                "data de publicação": " 15 de abril de 2014",
+                "sinopse": "Em Para todos os garotos que já amei, de Jenny Han, a protagonista de 16 anos Lara Jean Song Covey escreve cartas de amor secretas para cinco garotos por quem já se apaixonou, mas elas são enviadas sem o seu consentimento e viram sua vida amorosa de cabeça para baixo.",
+                "emprestimo": "31/12/2025",
+                "devolução": "14/01/2026"
+            },
+            {
+                "nome": "Como eu era antes de você",
+                "autor(a)":"Jojo Moyes",
+                "data de publicação": "5 de janeiro de 2012",
+                "sinopse": "Como Eu Era Antes de Você, de Jojo Moyes, acompanha Louisa Clark, uma jovem de 26 anos sem grandes ambições que aceita trabalhar como cuidadora de Will Traynor, um ex-executivo bem-sucedido e esportivo de 35 anos que ficou tetraplégico após um acidente de moto.",
+                "emprestimo": "28/12/2025",
+                "devolução": "05/01/2026"
+            }
+        ]
+    },
+    {
+        "matricula": "2026002",
+        "senha": "654321",
+        "nome": "Ricardo",
+        "curso": "Técnico em Informática",
+        "modulo": 6,
+        "meus livros": [
+            {
+                "nome": "Noites Brancas",
+                "autor(a)":"Fiódor Dostoiévski",
+                "data de publicação": "15 abril de 1849",
+                "sinopse": "Noites Brancas é uma novela curta de Fiódor Dostoiévski sobre o encontro fugaz de quatro noites entre um jovem sonhador solitário e Nástienka, uma moça de coração partido, em São Petersburgo.",
+                "emprestimo": "29/12/2025",
+                "devolução": "12/01/2026"
+            }
+        ]
+    },
+    {
+        "matricula": "2026003",
+        "senha": "abc123",
+        "nome": "Davi Hyan",
+        "curso": "Técnico em Informática",
+        "modulo": 2,
+        "meus livros": [
+            {
+                "nome": "Melhor do que nos filmes",
+                "autor(a)":"Lynn Painter",
+                "data de publicação": "Abril de 2023",
+                "sinopse": "Melhor do que nos filmes, de Lynn Painter, acompanha Liz Buxbaum, uma romântica incurável que sonha viver uma história digna de comédia romântica no último ano do ensino médio e pede ajuda ao vizinho implicante Wesley Bennett para conquistar seu amor de infância, Michael Young, para o baile de formatura.",
+                "emprestimo": "31/12/2025",
+                "devolução": "14/01/2026"
+            },
+            {
+                "nome": " Percy Jackson e os Olimpianos: O Ladrão de Raios",
+                "autor(a)":" Rick Riordan",
+                "data de publicação": " 28 de junho de 2005",
+                "sinopse": "Em O Ladrão de Raios, Percy Jackson, um garoto de 12 anos diagnosticado com TDAH e dislexia, descobre ser um semideus filho de Poseidon e precisa cruzar os Estados Unidos para recuperar o raio-mestre roubado de Zeus em dez dias, evitando uma guerra entre os deuses do Olimpo.",
+                "emprestimo": "31/12/2025",
+                "devolução": "14/01/2026"
+            }
+        ]
+    },
+        {
+        "matricula": "2026004",
+        "senha": "852963741",
+        "nome": "Marilia",
+        "curso": "Técnico em Informática",
+        "modulo": 4,
+        "meus livros": [
+            {
+                "nome": "Orgulho e Preconceito",
+                "autor(a)":"Jane Austen",
+                "data de publicação": " 28 de janeiro de 1813",
+                "sinopse": "Orgulho e Preconceito, romance clássico de Jane Austen publicado em 1813, acompanha a espirituosa Elizabeth Bennet e o rico e reservado Sr. Darcy na Inglaterra rural enquanto ambos superam julgamentos apressados e barreiras sociais para ficarem juntos.",
+                "emprestimo": "20/12/2025",
+                "devolução": "04/01/2026"
+            }
+        ]
+    }
+]
